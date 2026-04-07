@@ -36,12 +36,6 @@ void mergeSort(int a[], int l, int r){
 
 }
 int main(){
-    int n = 100;
-    int a[100];
-    srand(time(NULL));
-    for(int i = 0; i < n; i++) a[i] = rand() % 1000;
-    mergeSort(a, 0, n -1);
-    for(int x : a) cout << x << " ";
-    cout << endl;
+    
 
 }

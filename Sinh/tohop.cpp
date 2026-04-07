@@ -3,7 +3,7 @@ using namespace std;
 int a[100],n,k;
 bool final = false;
 void Init(){
-    for(int i = 1; i <= k; i++) a[i] = 1;
+    for(int i = 1; i <= k; i++) a[i] = i;;
 }
 
 void Sinh(){
@@ -11,7 +11,7 @@ void Sinh(){
     while(i >= 1 && a[i] == n -k +i){
         --i;
     };
-    if(i == 0) final = true;
+    if(i == k) final = true;
     else{
         a[i]++;
         for(int j = i + 1; j <= k; j++) a[j] = a[j-1] + 1;
